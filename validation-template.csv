@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (testbench V01),q=1,,NOT RUN,
+T02,Missing or empty input (testbench V02 and V03),q=x,,NOT RUN,
+T03,Constraint violation: reset not 0 or 1 (testbench V04),q=x,,NOT RUN,
